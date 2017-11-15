@@ -16,7 +16,7 @@ See
 *	side entry 
 ###	J3 GNSS connector (ufl)  
 ###     [J4 WASP / WP USB OTG port in USB device mode](../wiki/USB_deviceMode)
-###     [J4 WASP / WP USB OTG port in USB host mode])(../wiki/USB_hostMode)
+###     [J4 WASP / WP USB OTG port in USB host mode](../wiki/USB_hostMode)
 ###	[J5 30 pin 0.1” header](../wiki/WASP_J5_30W_header)  
 ###	J6 Cellular main connector (ufl)  
   
