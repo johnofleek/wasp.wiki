@@ -1,21 +1,4 @@
-## General info
-
-The WASP is intended to be a general purpose PCA for use with the Sierra Wireless WP series. The Sierra Wireless CF3 socketed module connector supports current 4G and 3G WP variants  
-The current WP products contain an ARM processor which has the Linux operating system and also a Legato framework preinstalled.  
-
-See   
-[http://legato.io]
-[https://source.sierrawireless.com/] 
-
-##	Connectors  
-
-###	J6 	Cellular main connector (ufl)  
-###	J3 	GNSS connector (ufl)  
-###	J2	SIM  
-*	micro SIM connector  
-*	side entry
-
-###	J5 30 pin 0.1” header 
+###	J5 30 pin 0.1” header functionality summary 
 	
 #### Logic pins
 Voltage translation on the following signals is set by the voltage on J5 VEXT. 
@@ -29,6 +12,8 @@ The direction is fixed by the voltage level translation hardware
 
 #### Power pins  
 	Refer to power sections  
+
+## Pinout
 
 | PIN | FUNCTION | NOTES     | PIN | FUNCTION | NOTES |
 | --- | -------- | -----     | --- | -------- | ----- |
