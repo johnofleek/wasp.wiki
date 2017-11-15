@@ -34,7 +34,7 @@ The direction is fixed by the voltage level translation hardware
 | 28 | UART1_RTSx | IN *          | 27 | UART1_DTRx | IN *    |
 
 \* Signalling voltage is set by the voltage on VEXT PIN 13  
-\**0 Warning only one 5V power source allowed  
+\**1 Warning only one 5V power source allowed  
 \**2 default (on board regulator enabled , R16 fitted)  
 \**3 sets IO voltage - See notes in WASP power paths  
 
