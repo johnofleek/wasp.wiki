@@ -45,10 +45,10 @@ The direction is fixed by the voltage level translation hardware
 | 16 | GND       |                | 15 | GPIO2x     | INPUT * |
 | 18 | GPIO8x    | OUTPUT *       | 17 | GPIO21x    | INPUT * |
 | 20 |           |                | 19 | GPIO38x    | INPUT * | 
-| 22 |           | 			21	GND	
-24				23		
-26	GND			25		
-28	UART1_RTSx	IN *		27	UART1_DTRx	IN *
+| 22 |           |                | 21 | GND        |         |
+| 24 |           |                | 23 |            |         |	 
+| 26 | GND       |                | 25 |            |         |
+| 28 | UART1_RTSx | IN *          | 27 | UART1_DTRx | IN *    |
 
 \**0 Warning only one 5V power source allowed  
 \**2 default (on board regulator enabled , R16 fitted)  
