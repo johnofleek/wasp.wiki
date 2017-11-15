@@ -6,8 +6,8 @@ The WASP is intended to be a general purpose PCA for use with the Sierra Wireles
 The current WP products contain an ARM processor which has the Linux operating system and also a Legato framework preinstalled.  
 
 See   
-[http://legato.io]  
-[https://source.sierrawireless.com/] 
+[Legato](http://legato.io)  
+[Source](https://source.sierrawireless.com/)
 
 ##	Connectors
   
