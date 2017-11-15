@@ -3,7 +3,8 @@ Welcome to the wasp wiki!
 ## General info
 
 The WASP is intended to be a general purpose PCA for use with the Sierra Wireless WP series. The Sierra Wireless CF3 socketed module connector supports current 4G and 3G WP variants  
-The current WP products contain an ARM processor which has the Linux operating system and also a Legato framework preinstalled.  
+
+The current Sierra Wireless WP products (2017) contain an ARM processor which has an embedded linux operating system and the Legato framework preinstalled.  
 
 See   
 [Legato](http://legato.io)  
