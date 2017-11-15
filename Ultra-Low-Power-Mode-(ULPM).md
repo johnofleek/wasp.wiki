@@ -21,7 +21,7 @@ In order to reduce current modifications are required to the PCA
 7. Fit Mod. wire from C9 VCORE (1V8) to J5 PIN 25
 8. Fit a jumper wire from J5 PIN 25 TO J11 round pin  
 
-The following diagram indicates the wire modes required to the PCA  
+The following diagram indicates the wire modifications required to the PCA  
 
 ![text](https://github.com/johnofleek/wasp/blob/master/lowPowerWaspPowerPath.png)
 
