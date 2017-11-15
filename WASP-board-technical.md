@@ -34,18 +34,15 @@ The direction is fixed by the voltage level translation hardware
 
 | PIN | FUNCTION | NOTES     | PIN | FUNCTION | NOTES |
 | --- | -------- | -----     | --- | -------- | ----- |
-| 0   | 5V       | IN or OUT \*\* | -1 | I2C_SDAx |IO * |
-| 2   | UART1_RXx | OUT *| 1 | UART1_TXx | IN * |
-
-
-4	UART2_RXx	OUT *		3	GND	
-6	UART2_TXx	IN *		5	V_MODULE	Nominal 3V7 
-OUT default (on board regulator enabled , R16 fitted)
-8	I2C_CLKx	IO *		7	UART1_CTSxx	OUT *
-10	SPI_MOSIx	OUT *		9	SPI_CLKx	IN *
-12	SPI_CEnx	OUT *		11	SPI_MISOx	IN *
-14	GPIO7x	OUTPUT *		13	VEXT	IN or OUT 
- sets IO voltage
+| 0 | 5V         | IN or OUT \*\* | -1 | I2C_SDAx   | IO *  |
+| 2 | UART1_RXx  | OUT *          | 1 | UART1_TXx   | IN *  |
+| 4 | UART2_RXx	 | OUT * 	  | 3 |	GND         |       |	
+| 6 | UART2_TXx	 | IN *	          | 5 | V_MODULE    | Default 3V7 OUT \*\*\* |
+| 8 | I2C_CLKx   | IO *           | 7 | UART1_CTSxx | OUT * |
+| 10 | SPI_MOSIx | OUT *          | 9 | SPI_CLKx    | IN *  |
+| 12 | SPI_CEnx  | OUT *          | 11 | SPI_MISOx  | IN *  |
+| 14 | GPIO7x    | OUTPUT *       | 13 | VEXT       | IN or OUT  
+sets IO voltage|
 See notes in 
 WASP power paths
 16	GND			15	GPIO2x	INPUT *
@@ -57,5 +54,6 @@ WASP power paths
 28	UART1_RTSx	IN *		27	UART1_DTRx	IN *
 
 \*\* Warning only one 5V power source allowed 
+\*\*\* default (on board regulator enabled , R16 fitted)
 
  
