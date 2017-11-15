@@ -41,7 +41,7 @@ The direction is fixed by the voltage level translation hardware
 | 8 | I2C_CLKx   | IO *           | 7 | UART1_CTSxx | OUT * |
 | 10 | SPI_MOSIx | OUT *          | 9 | SPI_CLKx    | IN *  |
 | 12 | SPI_CEnx  | OUT *          | 11 | SPI_MISOx  | IN *  |
-| 14 | GPIO7x    | OUTPUT *       | 13 | VEXT       | IN or OUT  
+| 14 | GPIO7x    | OUTPUT *       | 13 | VEXT       | IN or OUT  \*\*3
 sets IO voltage|
 See notes in 
 WASP power paths
@@ -53,7 +53,8 @@ WASP power paths
 26	GND			25		
 28	UART1_RTSx	IN *		27	UART1_DTRx	IN *
 
-\*\* Warning only one 5V power source allowed 
-\*\*\* default (on board regulator enabled , R16 fitted)
+\**0 Warning only one 5V power source allowed 
+\**2 default (on board regulator enabled , R16 fitted)
+\**3 sets IO voltage - See notes in WASP power paths
 
  
