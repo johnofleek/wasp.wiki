@@ -3,6 +3,6 @@ skjhkjsh
 ;ls;l
 
 
+![text](https://github.com/johnofleek/wasp/lowPowerWaspPowerPath.png)
 
-
-[[https://github.com/johnofleek/wasp/lowPowerWaspPowerPath.png]]
+[[]]
