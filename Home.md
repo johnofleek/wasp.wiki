@@ -15,7 +15,7 @@ See
 ###	J2	SIM  
 *	micro SIM connector  
 *	side entry
-###	[J5 30 pin 0.1” header](../wasp/wiki/WASP-J5-30W-0.1%22-header)
+###	[J5 30 pin 0.1” header](../wiki/WASP_J5_30W_header)
 **[WASP TECHNICAL](../wiki/WASP-board-technical)**  
 **[ULPM](../wiki/Ultra-Low-Power-Mode-(ULPM))**  
 **[I2C connectivity](../wiki/I2C-connectivity)**  
