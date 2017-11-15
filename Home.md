@@ -6,7 +6,7 @@ The WASP is intended to be a general purpose PCA for use with the Sierra Wireles
 The current WP products contain an ARM processor which has the Linux operating system and also a Legato framework preinstalled.  
 
 See   
-[http://legato.io]
+[http://legato.io]  
 [https://source.sierrawireless.com/] 
 
 ##	Connectors
@@ -19,10 +19,13 @@ See
 ###     [J4 WASP / WP USB OTG port in USB host mode](../wiki/USB_hostMode)
 ###	[J5 30 pin 0.1” header](../wiki/WASP_J5_30W_header)  
 ###	J6 Cellular main connector (ufl)  
-  
+###     J20 - USB 5V power input  
+* J20 can be used to power the WASP 5V power input if jumper J19 is attached.
+
   
 
 ##      Use guides  
+###     [WASP POWER](../wiki/waspPower)
 ###     [ULPM](../wiki/Ultra-Low-Power-Mode-(ULPM))
 ###     [I2C connectivity](../wiki/I2C-connectivity)
 
