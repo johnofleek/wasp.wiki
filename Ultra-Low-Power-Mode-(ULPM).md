@@ -5,9 +5,11 @@
 The board must be powered from a suitable external power supply. The power supply is directly connected to the WPxxxx module VBATT input. The external supply voltage and current capability must be compatible with the WASP and the WPxxxx.  
 
 This modification
-* powers down the WASP 3V3 regulator down during ULPM. Saving ~120uA
-* disables the WASP 3V7 regulator. Saving ~120uA
-* removing R23 and replacing with U5.  Saving ~750uA. Disadvantage - software reboot if wake event not set may never start  
+* Powers down the WASP 3V3 regulator down during ULPM. Saves ~120uA 
+  * Disadvantage only timer wakeup is possible - the regulator is powered down therefore J5 inputs are disabled.  
+* Disables the WASP 3V7 regulator. Saves ~120uA
+* Removing R23 and replacing with U5.  Saves ~750uA. 
+  * Disadvantage - software reboot if wake event not set may never start  
 
 
 
@@ -24,6 +26,14 @@ In order to reduce current modifications are required to the PCA
 The following diagram indicates the wire modifications required to the PCA  
 
 ![text](https://github.com/johnofleek/wasp/blob/master/lowPowerWaspPowerPath.png)
+
+## J5 Header pin out  
+
+![header pin out missing](https://github.com/johnofleek/wasp/blob/master/WASP_J5pinout.png)
+
+## WASP top side  
+
+![WASP TOP PIC MISSING](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
 
 ## Test procedure
 1. Apply a 3.9V 1.8A DC power supply between J5 PIN 5 and a ground pin
