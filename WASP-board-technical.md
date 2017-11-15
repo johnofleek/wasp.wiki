@@ -10,9 +10,7 @@ See
 ##	Connectors  
 
 ###	J6 	Cellular main connector (ufl)  
-
 ###	J3 	GNSS connector (ufl)  
-
 ###	J2	SIM  
 *	micro SIM connector  
 *	side entry
