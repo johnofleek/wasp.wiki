@@ -38,5 +38,12 @@ The direction is fixed by the voltage level translation hardware
 \**2 default (on board regulator enabled , R16 fitted)  
 \**3 sets IO voltage - See notes in WASP power paths  
 
+## J5 Header pin out pictorial  
+
+![header pin out missing](https://github.com/johnofleek/wasp/blob/master/WASP_J5pinout.png)
+
+## WASP Top side   
+![WASP TOP PIC MISSING](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
+
 
  
