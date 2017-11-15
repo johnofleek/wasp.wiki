@@ -29,8 +29,9 @@ The following diagram indicates the wire modes required to the PCA
 1. Apply a 3.9V 1.8A DC power supply between J5 PIN 5 and a ground pin
 2. After the WP OS has booted shell into WP via the USB port (e.g. root@192.168.2.2) 
 3. On the WP command line  
-  3.1 root@swi-mdm9x15:~# pmtool bootOn timer 1000  
-  3.2 root@swi-mdm9x15:~# pmtool shutdown  
+  3.1 root@swi-mdm9x15:\~\# pmtool bootOn timer 1000  
+  3.2 root@swi-mdm9x15:\~\# pmtool shutdown  
+4. Measure the supply current
  
 ## Test results
 ULPM sleep current with 3.9V applied to the power input measures as <20uA 
