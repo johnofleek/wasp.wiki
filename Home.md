@@ -9,16 +9,19 @@ See
 [http://legato.io]
 [https://source.sierrawireless.com/] 
 
-##	Connectors  
-###	J6 	Cellular main connector (ufl)  
-###	J3 	GNSS connector (ufl)  
-###	J2	SIM  
+##	Connectors
+  
+###	J2 SIM  
 *	micro SIM connector  
-*	side entry
+*	side entry 
+###	J3 GNSS connector (ufl)  
+###     [J4 WASP / WP USB OTG port in USB device mode](../wiki/USB_deviceMode)
 ###	[J5 30 pin 0.1” header](../wiki/WASP_J5_30W_header)  
+###	J6 Cellular main connector (ufl)  
+  
+  
 
-
- 
-**[ULPM](../wiki/Ultra-Low-Power-Mode-(ULPM))**  
-**[I2C connectivity](../wiki/I2C-connectivity)**  
+##      Use guides  
+###     [ULPM](../wiki/Ultra-Low-Power-Mode-(ULPM))
+###     [I2C connectivity](../wiki/I2C-connectivity)
 
