@@ -25,15 +25,15 @@ In order to reduce current modifications are required to the PCA
 
 The following diagram indicates the wire modifications required to the PCA  
 
-![text](https://github.com/johnofleek/wasp/blob/master/lowPowerWaspPowerPath.png)
+![lowPowerWaspPowerPath.png missing](https://github.com/johnofleek/wasp/blob/master/lowPowerWaspPowerPath.png)
 
 ## J5 Header pin out  
 
-![header pin out missing](https://github.com/johnofleek/wasp/blob/master/WASP_J5pinout.png)
+![WASP_J5pinout.png missing](https://github.com/johnofleek/wasp/blob/master/WASP_J5pinout.png)
 
 ## WASP top side  
 
-![WASP TOP PIC MISSING](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
+![WASPtop.png missing](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
 
 ## Test procedure
 1. Apply a 3.9V 1.8A DC power supply between J5 PIN 5 and a ground pin
