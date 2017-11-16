@@ -26,6 +26,8 @@ See
   
 
 ##      Use guides  
+
+###	[LEDs](../wiki/LEDs)
 ###     [WASP POWER](../wiki/waspPower)
 ###     [ULPM](../wiki/Ultra-Low-Power-Mode-(ULPM))
 ###     [I2C connectivity](../wiki/I2C-connectivity)
