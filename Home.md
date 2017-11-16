@@ -29,7 +29,11 @@ See
 ###     J10 Disable 3V7 regulator
 ###     J11 Disable 3V3 regulator
 ###     J13 WP RESET_IN_N (SQUARE PIN)
-###     J14 WP UIM1 DETECT (CF PIN 64) 
+###     J14 WP UIM1 DETECT (CF PIN 64 ROUND PIN) 
+###     J15 WP ADC0 (CF PIN 25 SQUARE PIN)
+###     J16 WP ADC1 (CF PIN 24 SQUARE PIN)
+###     J17 WP BAT_RTC (CF PIN 21 SQUARE PIN)
+###     J18 WP HSIC
 ###     J19 Connect power USB connector to internal power rail
 ###     J20 USB 5V power input  
 * J20 can be used to power the WASP 5V power input if jumper J19 is attached.
