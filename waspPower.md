@@ -59,4 +59,6 @@ The current drawn by VEXT is low (mA).
 
 
 ### WASP power paths
-The following diagram shows the main power path options on the WASP PCA. Documentation on 
+The following diagram shows the main power path options on the WASP PCA. Documentation on   
+
+![waspPowerPath.png](../wasp/waspPowerPath.png)
