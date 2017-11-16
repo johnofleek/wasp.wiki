@@ -28,7 +28,7 @@ See
 ###     J8 Connect 3V3 rail to J5 header pin  
 ###     J10 Disable 3V7 regulator
 ###     J11 Disable 3V3 regulator
-###     J1" WP BOOTn (SQUARE PIN)
+###     J12 WP BOOTn (SQUARE PIN)
 ###     J13 WP RESET_IN_N (SQUARE PIN)
 ###     J14 WP UIM1 DETECT (CF PIN 64 ROUND PIN) 
 ###     J15 WP ADC0 (CF PIN 25 SQUARE PIN)
