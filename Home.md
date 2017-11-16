@@ -1,5 +1,8 @@
 Welcome to the wasp wiki!  
 
+## WASP PCA   
+![WASP TOP PIC MISSING](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
+
 ## General info
 
 The WASP is intended to be a general purpose PCA for use with the Sierra Wireless WP series. The Sierra Wireless CF3 socketed module connector supports current 4G and 3G WP variants  
