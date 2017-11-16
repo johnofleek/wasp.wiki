@@ -1,7 +1,7 @@
-###LED D5	
+### LED D5	
   WWAN LED	Driven by WP PIN 106  
 
-###LED D6
+### LED D6
   APP_LED	Driven by WP PIN105 GPIO33  
 
 
