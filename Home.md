@@ -15,6 +15,7 @@ See
 
 ##	Connectors
   
+###     J1 Connect OTG 5V to internal power rail  
 ###	J2 SIM  
 *	micro SIM connector  
 *	side entry 
@@ -22,7 +23,14 @@ See
 ###     [J4 WASP / WP USB OTG port in USB device mode](../wiki/USB_deviceMode)
 ###     [J4 WASP / WP USB OTG port in USB host mode](../wiki/USB_hostMode)
 ###	[J5 30 pin 0.1” header](../wiki/WASP_J5_30W_header)  
-###	J6 Cellular main connector (ufl)  
+###	J6 Cellular main connector (ufl) 
+###     J7 Connect 3V7 (3V7_LO) regulator to WP VBATT
+###     J8 Link 3V3 rail to header  
+###     J10 Disable 3V7 regulator
+###     J11 Disable 3V3 regulator
+###     J13 WP RESET_IN_N (SQUARE PIN)
+###     J14 WP UIM1 DETECT (CF PIN 64) 
+###     J19 Connect power USB connector to internal power rail
 ###     J20 - USB 5V power input  
 * J20 can be used to power the WASP 5V power input if jumper J19 is attached.
 
