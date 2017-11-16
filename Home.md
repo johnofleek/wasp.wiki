@@ -25,9 +25,10 @@ See
 ###	[J5 30 pin 0.1” header](../wiki/WASP_J5_30W_header)  
 ###	J6 Cellular main connector (ufl) 
 ###     J7 Connect 3V7 (3V7_LO) regulator to WP VBATT
-###     J8 Link 3V3 rail to header  
+###     J8 Connect 3V3 rail to J5 header pin  
 ###     J10 Disable 3V7 regulator
 ###     J11 Disable 3V3 regulator
+###     J1" WP BOOTn (SQUARE PIN)
 ###     J13 WP RESET_IN_N (SQUARE PIN)
 ###     J14 WP UIM1 DETECT (CF PIN 64 ROUND PIN) 
 ###     J15 WP ADC0 (CF PIN 25 SQUARE PIN)
