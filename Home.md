@@ -31,7 +31,7 @@ See
 ###     J13 WP RESET_IN_N (SQUARE PIN)
 ###     J14 WP UIM1 DETECT (CF PIN 64) 
 ###     J19 Connect power USB connector to internal power rail
-###     J20 - USB 5V power input  
+###     J20 USB 5V power input  
 * J20 can be used to power the WASP 5V power input if jumper J19 is attached.
 
   
