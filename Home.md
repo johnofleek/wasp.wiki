@@ -46,5 +46,6 @@ See
 ###	[LEDs](../wiki/LEDs)
 ###     [WASP POWER](../wiki/waspPower)
 ###     [ULPM](../wiki/Ultra-Low-Power-Mode-(ULPM))
+###     [SLEEP](../wiki/sleepMode)
 ###     [I2C connectivity](../wiki/I2C-connectivity)
 
