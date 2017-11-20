@@ -22,5 +22,9 @@ connect UART1_TX UART2_TX MISO via 1K to GND  (todo - try 1M)
 Make sure all wake locks are off
 
 ### WASP SLEEP current measurement 
-Measured on at around 1.8mA (WP 85 datasheet values 1.2mA to 1.6mA )  
-Current profile is not constant and needs further investigation
+Measured current at VIN as per ULPM test
+   1.8mA (WP 85 datasheet values 1.2mA to 1.6mA )  
+  
+Current profile is not constant and needs further investigation  
+
+Todo - retest powered by 5V input
