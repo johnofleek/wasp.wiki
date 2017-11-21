@@ -6,6 +6,7 @@ Tested with Legato 16.10.3 and WP85
 cm radio off
 
 ### set outputs as output and low
+```
 echo 8 >  /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio8/direction
 echo 0 > /sys/class/gpio/gpio8/value
@@ -13,7 +14,7 @@ echo 0 > /sys/class/gpio/gpio8/value
 echo 7 >  /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio7/direction
 echo 0 > /sys/class/gpio/gpio7/value
-
+```
 ### Logic input default states - unconnected / floating inputs
 connect GPIO2 GPIO21 GPIO38 UART1_DTR to ground  
 connect UART1_TX UART2_TX MISO via 1K to GND  (todo - try 1M)
