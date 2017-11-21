@@ -24,8 +24,9 @@ Connect the following unconnected / floating input signals to ground (GND) via a
 * UART2_TX
 * MISO
 
-### USB
-To disable USB - disconnect any cable plugged into J4 USB OTG
+### USB state setting
+USB-SS - disconnect any cable plugged into J4 USB OTG  
+USB active - cable plugged into WASP USB OTG and into a Host - host able to ping WP
 
 ### legato wake locks
 Make sure all wake locks are off
