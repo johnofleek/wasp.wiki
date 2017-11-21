@@ -15,17 +15,32 @@ echo 7 >  /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio7/direction
 echo 0 > /sys/class/gpio/gpio7/value
 ```
-### Logic input default states - unconnected / floating inputs
-connect GPIO2 GPIO21 GPIO38 UART1_DTR to ground  
-connect UART1_TX UART2_TX MISO via 1K to GND  (todo - try 1M)
+### Logic input default states - 
+Connect the following unconnected / floating input signals to ground (GND) via a 1M resistor 
+* GPIO2 
+* GPIO21  
+* GPIO38 
+* UART1_DTR
+* UART1_RTS
+* UART1_TX
+* UART2_TX
+* MISO
+
+### USB
+To disable USB - disconnect any cable plugged into J4 USB OTG
 
 ### legato wake locks
 Make sure all wake locks are off
 
-### WASP SLEEP current measurement 
+### WASP SLEEP current measurement - NO USB - NO RADIO
+
 Measured current at VIN as per ULPM test
    1.65mA (WP 85 datasheet values 1.2mA to 1.6mA )  
   
 Current profile is not constant and needs further investigation  
+
+### WASP SLEEP current measurement + USB - NO RADIO
+
+
 
 Todo - retest powered by 5V input
