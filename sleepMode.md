@@ -45,7 +45,7 @@ Current profile is not constant and needs further investigation
 Measured current at VIN as per ULPM test  
     39mA (WP 85 datasheet values 34 to 40mA )  
 
-** powered from 5V
+** powered from 5V  
 40.3mA
 
 
