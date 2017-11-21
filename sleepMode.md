@@ -24,7 +24,7 @@ Make sure all wake locks are off
 
 ### WASP SLEEP current measurement 
 Measured current at VIN as per ULPM test
-   1.8mA (WP 85 datasheet values 1.2mA to 1.6mA )  
+   1.65mA (WP 85 datasheet values 1.2mA to 1.6mA )  
   
 Current profile is not constant and needs further investigation  
 
