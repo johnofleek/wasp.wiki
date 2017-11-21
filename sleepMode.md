@@ -33,13 +33,13 @@ Make sure all wake locks are off
 
 ### WASP SLEEP current measurement (Airplane mode, USB-SS)
 
-Measured current at VIN as per ULPM test
+Measured current at VIN as per ULPM test  
    1.33mA (WP 85 datasheet values 1.2mA to 1.6mA )  
   
 Current profile is not constant and needs further investigation  
 
 ### WASP SLEEP current measurement (Airplane mode, USB-Active)
-Measured current at VIN as per ULPM test
+Measured current at VIN as per ULPM test  
     39mA (WP 85 datasheet values 34 to 40mA )  
 
 
