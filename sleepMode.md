@@ -40,7 +40,8 @@ Measured current at VIN as per ULPM test
 Current profile is not constant and needs further investigation  
 
 ### WASP SLEEP current measurement + USB - NO RADIO
-
+Measured current at VIN as per ULPM test
+    39mA
 
 
 Todo - retest powered by 5V input
