@@ -2,12 +2,12 @@
 
 To achieve lowest WASP current consumption
 * without modifying the WASP board
-* WASP input voltage 5V
+* with a WASP input voltage of 5V
 
 ### Setup
-Connect 1M resistors to ground on all the unused IO on the header.
+Connect 1M resistors to ground on all the unused IO on the J5 header (see pictures below).
 
-The reason this is necessary is that floating level shifter IO causes excess current flow between the level shifters and the WP when the WP core voltage is 0V (ULPM)
+The reason this is necessary is that floating the level translator IO causes excess current flow between the level translator and the WP when the WP core voltage is 0V (ULPM)
 
 
 ### Test procedure used
@@ -19,7 +19,7 @@ The reason this is necessary is that floating level shifter IO causes excess cur
 4. Measure the supply current
  
 ### Test results
-ULPM sleep current with 5V applied to the 5V input measures as <220uA 
+ULPM sleep current with 5V applied to the 5V input measures as < 260uA 
 
 ### Construction
 
