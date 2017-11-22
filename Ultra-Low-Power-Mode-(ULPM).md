@@ -1,4 +1,4 @@
-## Modifying the 000-632-02 WASP PCA to achieve low current operation
+## Modifying the 000-632-02 WASP PCA to achieve lowest possible current operation
 
  __WARNING - FAILURE TO MODIFY THE PCA CORRECTLY WILL DAMAGE THE WASP AND THE WPxxxx MODULE__
 
@@ -6,7 +6,9 @@ The board must be powered from a suitable external power supply. The power suppl
 
 This modification
 * Powers down the WASP 3V3 regulator down during ULPM. Saves ~120uA 
-  * Disadvantage only timer wakeup is possible - the regulator is powered down therefore J5 inputs are disabled.  
+  * Timer wakeup is possible
+  * J5 level translation is disabled as WP VCORE is off  
+  * WP GPIO38 is active as an input - but level translation is off 
 * Disables the WASP 3V7 regulator. Saves ~120uA
 * Removing R23 and replacing with U5.  Saves ~750uA. 
   * Disadvantage - software reboot if wake event not set may never start  
