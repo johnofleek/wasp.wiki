@@ -19,7 +19,7 @@ This modification
   * Disadvantage - if a software reboot occurs and no wake event is set the WASP may not turn back on  
 
 
-In order to reduce current - modifications are required to the PCA
+In order to reduce current modifications are required to the PCA as follows
 1. Remove R23
 2. Add U5
 3. Remove J1
