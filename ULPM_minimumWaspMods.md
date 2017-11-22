@@ -3,6 +3,7 @@
 To achieve lowest WASP current consumption
 * without modifying the WASP board
 * with a WASP input voltage of 5V
+* leaves the Level translator powered (although this is pointless as the V_CORE voltage is 0)
 
 ### Setup
 Connect 1M resistors to ground on all the unused IO on the J5 header (see pictures below).
