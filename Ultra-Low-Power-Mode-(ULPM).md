@@ -5,14 +5,16 @@
 The board must be powered from a suitable external power supply. The power supply is directly connected to the WPxxxx module VBATT input. The external supply voltage and current capability must be compatible with the WASP and the WPxxxx.  
 
 This modification
-* Powers down the WASP 3V3 regulator down during ULPM. Saves ~120uA 
+* Powers down the WASP 3V3 regulator down during ULPM. 
+  * Saves ~120uA 
   * Timer wakeup is possible
   * J5 level translation is disabled as WP VCORE is off  
   * WP GPIO38 is active as an input - but level translation is off 
-* Disables the WASP 3V7 regulator. Saves ~120uA
-* Removing R23 and replacing with U5.  Saves ~750uA. 
-  * Disadvantage - software reboot if wake event not set may never start  
-
+* Disables the WASP 3V7 regulator. 
+  * Saves ~120uA
+* Removing R23 and replacing with U5.  
+  * Saves ~750uA. 
+  * Disadvantage - if a software reboot occurs and no wake event is set the WASP may not turn back on  
 
 
 In order to reduce current - modifications are required to the PCA
