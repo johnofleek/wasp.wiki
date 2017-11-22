@@ -19,7 +19,7 @@ The reason this is necessary is that floating the level translator IO causes exc
 4. Measure the supply current
  
 ### Test results
-ULPM sleep current with 5V applied to the 5V input measures as < 260uA 
+ULPM sleep current with 5V applied to the 5V input measures as < **260uA** 
 
 ### Construction
 
