@@ -1,5 +1,7 @@
 ## Modifying the 000-632-02 WASP PCA to achieve lowest possible current operation
 
+Goal - to achieve a WASP supply current < 50uA
+
  __WARNING - FAILURE TO MODIFY THE PCA CORRECTLY WILL DAMAGE THE WASP AND THE WPxxxx MODULE__
 
 The board must be powered from a suitable external power supply. The power supply is directly connected to the WPxxxx module VBATT input. The external supply voltage and current capability must be compatible with the WASP and the WPxxxx.  
@@ -39,7 +41,7 @@ The following diagram indicates the wire modifications required to the PCA
 
 ![WASPtop.png missing](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
 
-## Test procedure
+## Test procedure used
 1. Apply a 3.9V 1.8A DC power supply between J5 PIN 5 and a ground pin
 2. After the WP OS has booted shell into WP via the USB port (e.g. root@192.168.2.2) 
 3. On the WP command line  
