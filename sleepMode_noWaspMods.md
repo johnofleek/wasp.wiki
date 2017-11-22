@@ -1,0 +1,1 @@
+![missing picture of resistors connected to wasp Header](https://github.com/johnofleek/wasp/blob/master/HeaderWithResistors_20171122_163259.jpg)
