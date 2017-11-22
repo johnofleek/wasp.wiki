@@ -15,7 +15,7 @@ This modification
 
 
 
-In order to reduce current modifications are required to the PCA
+In order to reduce current - modifications are required to the PCA
 1. Remove R23
 2. Add U5
 3. Remove J1
