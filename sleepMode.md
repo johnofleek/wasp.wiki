@@ -48,6 +48,3 @@ Measured current at VIN as per ULPM test
 ** powered from 5V  
 40.3mA
 
-
-
-Todo - retest powered by 5V input
