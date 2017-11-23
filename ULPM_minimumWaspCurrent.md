@@ -1,12 +1,22 @@
-## Modifying the 000-632-02 WASP PCA to achieve lowest possible current operation
+### Objective
+For WASP board version 000-632-02  
+Achieve lowest possible WASP supply current in ULPM (Ultra Low Power Mode)
+Supply current goal < 50uA  
 
-Goal - to achieve a WASP supply current < 50uA
 
- __WARNING - FAILURE TO MODIFY THE PCA CORRECTLY WILL DAMAGE THE WASP AND THE WPxxxx MODULE__
+### Warnings
+ __FAILURE TO MODIFY AND OPERATE THE WASP PCA CORRECTLY WILL DAMAGE THE WASP AND THE WPxxxx MODULE__  
+The board must be powered from a suitable external power supply.  
+The power supply is directly connected to the WPxxxx module VBATT input.  
+The external supply voltage and current capability must be compatible with the WASP and the WPxxxx.  
 
-The board must be powered from a suitable external power supply. The power supply is directly connected to the WPxxxx module VBATT input. The external supply voltage and current capability must be compatible with the WASP and the WPxxxx.  
+### Tested on 
+| OS | Modem(s) |
+| --- | --- |
+| 16.10.3_7776bb75a488e0db67b0d24975b46dd0_modified| WP8548 |
 
-This modification
+### Summary of current saving measures
+
 * Powers down the WASP 3V3 regulator down during ULPM. 
   * Saves ~120uA 
   * Timer wakeup is possible
@@ -19,6 +29,7 @@ This modification
   * Disadvantage - if a software reboot occurs and no wake event is set the WASP may not turn back on  
 
 
+### WASP board modifications
 In order to reduce current modifications are required to the PCA as follows
 1. Remove R23
 2. Add U5
@@ -33,13 +44,6 @@ The following diagram indicates the wire modifications required to the PCA
 
 ![lowPowerWaspPowerPath.png missing](https://github.com/johnofleek/wasp/blob/master/lowPowerWaspPowerPath.png)
 
-## J5 Header pin out  
-
-![WASP_J5pinout.png missing](https://github.com/johnofleek/wasp/blob/master/WASP_J5pinout.png)
-
-## WASP top side  
-
-![WASPtop.png missing](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
 
 ## Test procedure used
 1. Apply a 3.9V 1.8A DC power supply between J5 PIN 5 and a ground pin
@@ -50,5 +54,12 @@ The following diagram indicates the wire modifications required to the PCA
 4. Measure the supply current
  
 ## Test results
-ULPM sleep current with 3.9V applied to the power input measures as <20uA 
+ULPM sleep current <20uA with 3.9V applied to the power input   
 
+## J5 Header pin out  
+
+![WASP_J5pinout.png missing](https://github.com/johnofleek/wasp/blob/master/WASP_J5pinout.png)
+
+## WASP top side  
+
+![WASPtop.png missing](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
