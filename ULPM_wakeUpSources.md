@@ -24,6 +24,10 @@ Test wakeup on event
 pmtool shutdown
 ```
 
+Apply an appropriate signal voltage to the input under test and observe the WP exit ULPM and reboot.  
+
+Note that after a ULPM cycle all volatile data will be reset as the OS starts as per a power on reset. 
+
 ### connections for Hardware wakeup sources
 
 The signals used are directly connected to the WP module.  
