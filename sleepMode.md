@@ -9,8 +9,13 @@ Configure the WASP and WP so the lowest possible current is consumed when the WP
 
 ### Configuration
 
-#### sleep mode with radio off (still don't know how to make this stick after a power cycle)
-cm radio off
+#### sleep mode with radio off  
+In a WP shell send command  
+```
+cm radio off  
+```
+
+Note - still don't know how to make this stick after a power cycle  
 
 #### set outputs as output and low
 ```
@@ -33,43 +38,56 @@ Connect the following unconnected / floating input signals to ground (GND) via a
 * UART2_TX
 * MISO
 
-### USB state setting
+#### USB state setting
 USB-SS - disconnect any cable plugged into J4 USB OTG  
 USB active - cable plugged into WASP USB OTG and into a Host - host able to ping WP
 
-### legato wake locks
+#### Legato wake locks
 Make sure all wake locks are off. For example disable (stop or uninstall) the debug app and any other app that wakes the WP. 
 
-### WASP SLEEP current measurement (, USB-SS)
+### WASP SLEEP current measurement
 
-#### 3V9 operation  
+#### 3V9 operation - USB inactive 
 * Powered from a 3V9 supply
 * WASP configured as per ULPM lowest current test 
 * 5V regulator off
 * 3V3 regulator on
-* USB-SS mode  (inactive) cable disconnected
+* USB-SS mode  (USB inactive cable disconnected)
 * WP configured in Airplane mode (cm radio off)
 
 
 _Result_  <1.33mA    (WP 85 datasheet values 1.2mA to 1.6mA)
 
 
-#### 5V operation  
-* powered from a 5 supply  
+#### 5V operation - USB inactive
+* Powered from a 5V supply  
 * WASP configured as per normal 5V operation 
 * 5V regulator on
 * 3V3 regulator on
-* USB inactive
-
+* USB-SS mode  (USB inactive cable disconnected)
+* WP configured in Airplane mode (cm radio off)
 
 _Result_    <1.5mA
 
 
 
-### WASP SLEEP current measurement (Airplane mode, USB-Active)
-Measured current at VIN as per ULPM test  
-    39mA (WP 85 datasheet values 34 to 40mA )  
+#### 3V9 operation - USB active
+* Powered from a 3V9 supply
+* WASP configured as per ULPM lowest current test 
+* 5V regulator off
+* 3V3 regulator on
+* USB-Active mode  (USB inactive cable connected)
+* WP configured in Airplane mode (cm radio off)
 
-** powered from 5V  
-40.3mA
+_Result_    < 39mA   (WP 85 datasheet values 34 to 40mA )  
+
+#### 5V operation - USB active  
+* Powered from a 5V supply  
+* WASP configured as per normal 5V operation 
+* 5V regulator on
+* 3V3 regulator on
+* USB-Active mode  (USB inactive cable connected)
+* WP configured in Airplane mode (cm radio off)
+
+_Result_    < 40.3mA
 
