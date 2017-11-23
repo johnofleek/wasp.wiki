@@ -1,9 +1,18 @@
-Tested with Legato 16.10.3 and WP85. Powered via 3.9V power supply local 3v7 PSU disabled
+### Objective
 
-### sleep mode with radio off (still don't know how to make this stick after a power cycle)
+Configure the WASP and WP so the lowest possible current is consumed when the WP enters SLEEP mode
+
+### Tested on 
+| OS | Modem(s) |
+| --- | --- |
+| 16.10.3_7776bb75a488e0db67b0d24975b46dd0_modified| WP8548 |
+
+### Configuration
+
+#### sleep mode with radio off (still don't know how to make this stick after a power cycle)
 cm radio off
 
-### set outputs as output and low
+#### set outputs as output and low
 ```
 echo 8 >  /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio8/direction
@@ -13,7 +22,7 @@ echo 7 >  /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio7/direction
 echo 0 > /sys/class/gpio/gpio7/value
 ```
-### Logic input default states - 
+#### Logic input default states - 
 Connect the following unconnected / floating input signals to ground (GND) via a 1M resistor 
 * GPIO2 
 * GPIO21  
@@ -29,17 +38,33 @@ USB-SS - disconnect any cable plugged into J4 USB OTG
 USB active - cable plugged into WASP USB OTG and into a Host - host able to ping WP
 
 ### legato wake locks
-Make sure all wake locks are off
+Make sure all wake locks are off. For example disable (stop or uninstall) the debug app and any other app that wakes the WP. 
 
-### WASP SLEEP current measurement (Airplane mode, USB-SS)
+### WASP SLEEP current measurement (, USB-SS)
 
-Measured current at VIN as per ULPM test  
-   1.33mA (WP 85 datasheet values 1.2mA to 1.6mA )  
+#### 3V9 operation  
+* Powered from a 3V9 supply
+* WASP configured as per ULPM lowest current test 
+* 5V regulator off
+* 3V3 regulator on
+* USB-SS mode  (inactive) cable disconnected
+* WP configured in Airplane mode (cm radio off)
 
-** powered from 5V  
-  1.5mA
 
-Current profile is not constant and needs further investigation  
+_Result_  <1.33mA    (WP 85 datasheet values 1.2mA to 1.6mA)
+
+
+#### 5V operation  
+* powered from a 5 supply  
+* WASP configured as per normal 5V operation 
+* 5V regulator on
+* 3V3 regulator on
+* USB inactive
+
+
+_Result_    <1.5mA
+
+
 
 ### WASP SLEEP current measurement (Airplane mode, USB-Active)
 Measured current at VIN as per ULPM test  
