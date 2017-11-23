@@ -17,7 +17,7 @@ cm radio off
 
 Note - still don't know how to make this stick after a power cycle  
 
-#### set outputs as output and low
+#### Set outputs as output and low
 ```
 echo 8 >  /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio8/direction
@@ -46,6 +46,7 @@ USB active - cable plugged into WASP USB OTG and into a Host - host able to ping
 Make sure all wake locks are off. For example disable (stop or uninstall) the debug app and any other app that wakes the WP. 
 
 ### WASP SLEEP current measurement
+_Note_ The following results were measured on a modified WASP board where R23 was removed and U5 fitted. This reduces the current consumption of the WASP by 0.75mA
 
 #### 3V9 operation - USB inactive 
 * Powered from a 3V9 supply
