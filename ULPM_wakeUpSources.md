@@ -7,16 +7,29 @@ To document possible WASP ULPM wakeup sources
 | 16.10.3_7776bb75a488e0db67b0d24975b46dd0_modified| WP8548 |
 
 
-### Testing the wakeup sources
-Set the wakeup event conditions as per the following examples 
+### Set the wakeup source(s)
+Set the wakeup event conditions as per your requirements. 
 
-Via a shell e.g. (root@192.168.2.2)
+For testing we used the pmtool installed on the WP by default and executed it via a WP shell e.g. (root@192.168.2.2).
 
 ```
 pmtool bootOn gpio 38 rising
 pmtool bootOn timer 1000
 pmtool bootOn adc <adcNum> <pollingInterval> <bootAboveValue> <bootBelowValue>
 ```
+
+Where
+<adcNum> is 0 for ADC0 and 1 for ADC 1
+<pollingInterval> The pollingInterval parameter specifies the time in milliseconds between ADC samples.
+<bootAboveValue> is in millivolts
+<bootBelowValue> is in millivolts
+
+If bootAboveValue is less than bootBelowValue, the device will boot if an ADC reading falls between bootAboveValue and bootBelowValue.  
+
+If bootAboveValue is greater than bootBelowValue, the system will boot if an ADC reading is either above bootAboveValue or below bootBelowValue.  
+
+
+
 
 Test wakeup on event   
 
