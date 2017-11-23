@@ -33,6 +33,8 @@ Note that after a ULPM cycle all volatile data will be reset as the OS starts as
 The signals used are directly connected to the WP module.  
 Make sure hardware signal sources are compatible with the module type and the inputs used.  
 In the case of the WP8548 the inputs are 1V8 compatible.  
+
+
 Note that the level translator doesn't work in ULPM. In ULPM GPIO 38 on J5 will not change the state of WP GPIO 38 - hence the need for the direct connection.   
 
 ![WASP_ulpmInputs.png](https://github.com/johnofleek/wasp/blob/master/WASP_ulpmInputs.png)  
