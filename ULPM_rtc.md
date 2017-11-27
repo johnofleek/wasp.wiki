@@ -13,6 +13,8 @@ Square pad is the +ve cell terminal
 Round pad is the 0V terminal  
 Refer to the WP datasheet for the voltage range and charging capability  
 
+Measured current into BAT_RTC during ULPM 5uA
+
 ### Option 2 - power the RTC from a local power supply  
 
 
@@ -26,7 +28,8 @@ The following example has been tested on the WP8548. It connects the 3V3 local s
 ![WASPtopside_RTC.png](https://github.com/johnofleek/wasp/blob/master/WASPtopside_RTC.png)
 
 Measured diode current when in normal mode 2.5uA  
-Measured diode current when in ULPM mode 5uA  (of course the 3v3 regulator was enabled and is consuming ~120uA from VIN)  
+Measured diode current when in ULPM mode 5uA  
+  (of course the 3v3 regulator was enabled and hence was consuming ~120uA from VIN)  
 
 
 ### Option 3 - don't power the BAT_RTC  
