@@ -4,7 +4,11 @@ When in ULPM the WPx5xx module removes power from the internal RTC.
   
 There is an external power pin available for the RTC (BAT_RTC).  
   
-The WPx5xx datasheet seems to indicate that the external operating voltage range of BAT_RTC is 2.0 to 3.25V and a current draw of around 5uA.
+The WPx5xx datasheet seems to indicate that the external operating voltage range of BAT_RTC is 2.0 to 3.25V and a current draw of around 5uA. 
+
+In ULPM if the BAT_RTC voltage changes - the current into BAT_RTC increases to around 200uA then after ~5 seconds returns to 5uA.  
+  
+When the WP module first enters ULPM the current occasional increases to 20uA. After a short while the current settles to a steady 5uA.
 
 ### Option 1 - power the RTC from an external rechargeable coin cell
 
