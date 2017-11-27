@@ -48,7 +48,7 @@ See
 ###     [ULPM - Lowest possible current - modifications](../wiki/ULPM_minimumWaspCurrent)
 ###     [ULPM - Current consumption - no WASP mods.](../wiki/ULPM_minimumWaspMods)
 ###     [ULPM - Wake up sources](../wiki/ULPM_wakeUpSources)
-###     [ULPM - RTC (Real Time Clock)(../wiki/ULPM_rtc)]
+###     [ULPM - RTC (Real Time Clock)](../wiki/ULPM_rtc)
 ###     [SLEEP mode - currentConsumption](../wiki/sleepMode)
 ###     [1-WIRE - adding 1-wire master to the WASP](../wiki/OneWire)
 ###     [I2C - connectivity](../wiki/I2C-connectivity)
