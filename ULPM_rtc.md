@@ -23,10 +23,10 @@ Be careful of the WP BAT_RTC voltage range and charging capability
 
 The following example has been tested on the WP8548. It connects the 3V3 local supply to WP BAT_RTC pin via a diode and resistor  
 
-[WASPtopside_RTC.png](https://github.com/johnofleek/wasp/blob/master/WASPtopside_RTC.png)
+![WASPtopside_RTC.png](https://github.com/johnofleek/wasp/blob/master/WASPtopside_RTC.png)
 
 Measured diode current when in normal mode 2.5uA  
-Measured diode current when in normal mode 5uA    
+Measured diode current when in ULPM mode 5uA  (of course the 3v3 regulator was enabled and is consuming ~120uA from VIN)  
 
 
 ### Option 3 - don't power the BAT_RTC  
