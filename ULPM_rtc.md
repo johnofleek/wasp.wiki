@@ -8,9 +8,28 @@ The WPx5xx datasheet seems to indicate that the external operating voltage range
 
 ### Option 1 - power the RTC from an external rechargeable coin cell
 
-### Option 2 - power the RTC from a local power supply
+J17 is 0.1" pitch
+Square pad is the +ve cell terminal  
+Round pad is the 0V terminal  
+Refer to the WP datasheet for the voltage range and charging capability  
 
-### Option 3 - don't power the RTC
+### Option 2 - power the RTC from a local power supply  
+
+
+J17 is 0.1" pitch
+Square pad is the +ve terminal  
+Round pad is the 0V terminal  
+Be careful of the WP BAT_RTC voltage range and charging capability  
+
+The following example has been tested on the WP8548. It connects the 3V3 local supply to WP BAT_RTC pin via a diode and resistor  
+
+[WASPtopside_RTC.png](https://github.com/johnofleek/wasp/blob/master/WASPtopside_RTC.png)
+
+Measured diode current when in normal mode 2.5uA  
+Measured diode current when in normal mode 5uA    
+
+
+### Option 3 - don't power the BAT_RTC  
 Real time will be lost to the OS following an ULPM cycle. However if internet connectivity is available the time can be set with a legato app that accesses an ntp server.  
   
 For example  
