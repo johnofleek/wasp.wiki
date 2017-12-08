@@ -1,0 +1,20 @@
+### Purpose
+To describe how to disable all WASP on board regulators and power WP and level translators from external power sources 
+
+### WASP power 3V7 regulator disable 
+
+1. Remove J7 - disconnects 3V7 regulator output from WP VBATT (NET V_MODULE) J5 - PIN 5  
+2. Fit J10 - disables 3V7 regulator  
+3. Power the WP module directly from J5 - PIN 5 (NET V_MODULE)  
+
+Note that this modifications removes the LED power source (NET 3V7_LO)
+
+### WASP power 3V3 regulator disable
+
+1. Remove J8 - disconnects 3V3 regulator output from Level translators (NET VEXT) - J5 PIN 13  
+2. Fit J11 - disables 3V3 regulator  
+
+
+## WASP top side  
+
+![WASPtop.png missing](https://github.com/johnofleek/wasp/blob/master/WASPtop.png)
