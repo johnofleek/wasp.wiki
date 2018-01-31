@@ -46,16 +46,16 @@ The current capability depends on the input power supply used and in some cases 
 
 ### VEXT configured as a 3V3 output
 To configure the WASP to supply 3V3 to VEXT add jumper J8. 
-There is a 5V input 3V3 output linear regulator on the WASP board that is connected to one side of J8.
-Net VEXT is on the other side of J8 – the voltage on VEXT sets the I2C / SPI / UARTs GPIO level shifters operating voltage.
+There is a 5V input 3V3 output linear regulator on the WASP board that is connected to one side of J8.  
+Net VEXT is on the other side of J8 – the voltage on VEXT sets the I2C / SPI / UARTs GPIO level shifters operating voltage.  
 
 ### VEXT configured as an input
 
 The purpose of this configuration is to enable the WASP input and output signals on J5 to set to match external logic.  
 
-To configure VEXT as an input remove jumper J8.
-VEXT voltage can be supplied from1.8V to 5V this sets the level shifted IO voltage.
-The current drawn by VEXT is low (mA).
+To configure VEXT as an input remove jumper J8.  
+VEXT voltage can be supplied from1.8V to 5V this sets the level shifted IO voltage.  
+The current drawn by VEXT is low (mA).  
 
 
 ### WASP power paths
