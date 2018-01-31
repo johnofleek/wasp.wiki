@@ -38,10 +38,10 @@ It is possible to power the WASP WP module directly by bypassing the 5V regulato
 ### Power supply outputs
 The WASP board has a number of power outputs.
 The current capability depends on the input power supply used and in some cases voltage regulators on the WASP board
-•	J4 USB OTG  host mode power output – see Connectors J4 section for details
-•	J5 3V3 1.5A 	independent from radio supply – powered from 5V
-•	J5 V_MODULE  	3V7 radio supply assumes WASP  3V7 regulator is enabled,  that the jumper is fitted and that a 5V supply is available
-•	J5 5V Assumes an input 5V supply is connected
+• J4 USB OTG  host mode power output – see Connectors J4 section for details  
+• J5 3V3 1.5A 	independent from radio supply – powered from 5V  
+• J5 V_MODULE  	3V7 radio supply assumes WASP  3V7 regulator is enabled,  that the jumper is fitted and that a 5V supply is available  
+• J5 5V Assumes an input 5V supply is connected  
 
 
 ### VEXT configured as a 3V3 output
