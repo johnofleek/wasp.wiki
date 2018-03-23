@@ -32,7 +32,7 @@ GPIO38x
 
 
 
-### VEXT as an 3V3 output 
+### VEXT as a 3V3 output 
 To configure the WASP to supply 3V3 to VEXT add jumper J8
 
 When VEXT is configured as an output the logic levels on J5 are 3V3
