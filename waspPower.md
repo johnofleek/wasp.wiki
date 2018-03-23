@@ -35,41 +35,24 @@ Before considering this option please be aware that incorrect operation can caus
 
 It is possible to power the WASP WP module directly by bypassing the 5V regulator.
 
-1.	Disconnect the WASP 3V7 regulator output from the WP module by removing jumper J7
-2.	Connect a suitable power supply to J5 pin V_MODULE –for the correct input voltage operating range refer to the appropriate WP module data sheet.
-3.	Be aware that the LEDs will be unpowered If 5V is not applied to the WASP  - this is because the LED supply is connected to 3V7_LO (see power paths)
-
+1. Disconnect the WASP 3V7 regulator output from the WP module by removing jumper J7
+2. Connect a suitable power supply to J5 pin V_MODULE –for the correct input voltage operating range refer to the appropriate WP module data sheet.
+3. Be aware that the LEDs will be unpowered If 5V is not applied to the WASP  - this is because the LED supply is connected to 3V7_LO (see power paths)
 
 
 
 ## WASP power output options
 ### Power supply outputs
-The WASP board has a number of power outputs.
-The current capability depends on the input power supply used and in some cases voltage regulators on the WASP board
-• J4 USB OTG  host mode power output – see Connectors J4 section for details  
-• J5 3V3 1.5A 	independent from radio supply – powered from 5V  
-• J5 V_MODULE  	3V7 radio supply assumes WASP  3V7 regulator is enabled,  that the jumper is fitted and that a 5V supply is available  
-• J5 5V Assumes an input 5V supply is connected  
+The WASP board has a number of power outputs. 
+The putput current capability depends on the input power supply used and in some cases voltage regulators on the WASP board  
+
+• J4 USB OTG  - host mode power output – see Connectors J4 section for details  
+• J5 3V3 1.5A - see https://github.com/johnofleek/wasp/wiki/waspLogicLevels
+• J5 V_MODULE - 3V7 radio supply - assumes WASP 3V7 regulator is enabled, that the jumper is fitted and that a 5V supply is available  
+• J5 5V  - assumes an input 5V supply is connected  
 
 
-### VEXT - J5 PIN 13 - configured as a 3V3 output
-The WASP board has a 3V3 output linear regulator. 
-The input power source for the regultator is connected to the WASP 5V bus.  
-To configure the WASP to supply 3V3 to VEXT add jumper J8. 
-There is a 5V input 3V3 output linear regulator on the WASP board that is connected to one side of J8.  
-Net VEXT is on the other side of J8  
-The voltage on VEXT sets the I2C / SPI / UARTs GPIO level shifters operating voltage.    
-For details https://github.com/johnofleek/wasp/blob/master/waspPowerPath.png 
 
-## Setting the GPIO voltage
-
- VEXT - J5 PIN 13 - configured as the WASP power supply input
-
-The purpose of this configuration is to enable the WASP input and output signals on J5 to set to match external logic.  
-
-To configure VEXT as an input remove jumper J8.  
-VEXT voltage can be supplied from1.8V to 5V this sets the level shifted IO voltage.  
-The current drawn by VEXT is low (mA).  
 
 
 ### WASP power paths
