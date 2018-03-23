@@ -1,4 +1,4 @@
-##Basics
+## Basics
 The voltage on VEXT - J5 PIN 13 sets the GPIO logic voltage high.
 
 The WASP has level shifting to the Cellular module on the following J5
