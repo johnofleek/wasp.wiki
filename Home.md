@@ -46,6 +46,7 @@ See
 ###	[LEDs](../wiki/LEDs)
 ###     [WASP Power - supply voltages ](../wiki/waspPower)
 ###     [WASP Power - powering from external regulators ](../wiki/waspPowerExternalPower)
+###     [WASP GPIO - setting the logic levels ](../wiki/waspLogicLevels)
 ###     [ULPM - Lowest possible current - modifications](../wiki/ULPM_minimumWaspCurrent)
 ###     [ULPM - Current consumption - no WASP mods.](../wiki/ULPM_minimumWaspMods)
 ###     [ULPM - Wake up sources](../wiki/ULPM_wakeUpSources)
