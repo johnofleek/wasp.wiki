@@ -25,9 +25,9 @@ Configure the jumpers to correctly route the input power for your application. B
 ### Powerering the WASP from a 5V power supply supply
 
 The WASP 5V input voltage supply options are as follows  
-1.	J4 USB OTG in device mode - power input - – see Connectors J4 section for details
-2.	J20 dedicated micro USB power input
-3.	J5 5V 
+1. J4 USB OTG in device mode - power input - – see Connectors J4 section for details  
+2. J20 dedicated micro USB power input  
+3. J5 5V   
 
 ### Alternative WASP power supply input - powering the WASP at the module supply voltage
 
@@ -35,9 +35,9 @@ Before considering this option please be aware that incorrect operation can caus
 
 It is possible to power the WASP WP module directly by bypassing the 5V regulator.
 
-1. Disconnect the WASP 3V7 regulator output from the WP module by removing jumper J7
-2. Connect a suitable power supply to J5 pin V_MODULE –for the correct input voltage operating range refer to the appropriate WP module data sheet.
-3. Be aware that the LEDs will be unpowered If 5V is not applied to the WASP  - this is because the LED supply is connected to 3V7_LO (see power paths)
+1. Disconnect the WASP 3V7 regulator output from the WP module by removing jumper J7  
+2. Connect a suitable power supply to J5 pin V_MODULE –for the correct input voltage operating range refer to the appropriate WP module datasheet  
+3. Be aware that the LEDs will be unpowered If 5V is not applied to the WASP  - this is because the LED supply is connected to 3V7_LO (see power paths)  
 
 
 
@@ -46,8 +46,8 @@ It is possible to power the WASP WP module directly by bypassing the 5V regulato
 The WASP board has a number of power outputs. 
 The putput current capability depends on the input power supply used and in some cases voltage regulators on the WASP board  
 
-• J4 USB OTG  - host mode power output – see Connectors J4 section for details  
-• J5 3V3 1.5A - see https://github.com/johnofleek/wasp/wiki/waspLogicLevels
+• J4 USB OTG  - host mode power output – see Connectors J4 section for details    
+• J5 3V3 1.5A - see https://github.com/johnofleek/wasp/wiki/waspLogicLevels  
 • J5 V_MODULE - 3V7 radio supply - assumes WASP 3V7 regulator is enabled, that the jumper is fitted and that a 5V supply is available  
 • J5 5V  - assumes an input 5V supply is connected  
 
