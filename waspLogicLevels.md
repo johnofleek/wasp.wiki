@@ -2,26 +2,30 @@
 The voltage on VEXT - J5 PIN 13 sets the GPIO logic voltage high.
 
 The WASP has level shifting to the Cellular module on the following J5
-I2C_SDAx
-UART1_RXx
-UART1_TXx
-UART2_RXx	
-UART2_TXx
-I2C_CLKx
-UART1_CTSxx
-SPI_MOSIx
-SPI_CLKx
-SPI_CEnx
-SPI_MISOx
-GPIO7x
-GPIO2x
-GPIO8x
-GPIO21x
-GPIO38x
-22			21	GND	
-24			23		
-26	GND		25		
-28	UART1_RTSx	IN *	27	UART1_DTRx	IN *
+
+UART1_RXx  
+UART1_TXx  
+UART1_RTSx  
+UART1_CTSxx  
+UART1_DTRx  
+
+UART2_RXx  	
+UART2_TXx  
+
+I2C_SDAx  
+I2C_CLKx  
+
+SPI_MOSIx  
+SPI_CLKx  
+SPI_CEnx  
+SPI_MISOx  
+
+GPIO7x  
+GPIO2x  
+GPIO8x  
+GPIO21x  
+GPIO38x  
+
 
 
 ### Default VEXT - J5 PIN 13 - configured as a 3V3 output
