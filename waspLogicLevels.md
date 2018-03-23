@@ -32,25 +32,22 @@ GPIO38x
 
 
 
-### Default VEXT - J5 PIN 13 - configured as a 3V3 output
-The WASP board has a 3V3 output linear regulator. 
-The input power source for the regultator is connected to the WASP 5V bus.  
-To configure the WASP to supply 3V3 to VEXT add jumper J8. 
-There is a 5V input 3V3 output linear regulator on the WASP board that is connected to one side of J8.  
-Net VEXT is on the other side of J8  
-The voltage on VEXT sets the I2C / SPI / UARTs GPIO level shifters operating voltage.    
-For details https://github.com/johnofleek/wasp/blob/master/waspPowerPath.png 
+### VEXT as an 3V3 output 
+To configure the WASP to supply 3V3 to VEXT add jumper J8
+
+When VEXT is configured as an output the logic levels on J5 are 3V3
 
 
-## Setting the GPIO voltage
 
- VEXT - J5 PIN 13 - configured as the WASP power supply input
+## VEXT as an input
+To configure the WASP to supply 3V3 to VEXT remove jumper J8
 
 The purpose of this configuration is to enable the WASP input and output signals on J5 to set to match external logic.  
 
-To configure VEXT as an input remove jumper J8.  
-VEXT voltage can be supplied from1.8V to 5V this sets the level shifted IO voltage.  
+VEXT voltage can be supplied from 1.8V to 5V 
+The voltage on VEXT sets the logic levels on J5 to the voltage on VEXT  
 The current drawn by VEXT is low (mA).  
 
 
 
+For details of power routing see https://github.com/johnofleek/wasp/blob/master/waspPowerPath.png 
