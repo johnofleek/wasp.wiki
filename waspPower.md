@@ -46,10 +46,12 @@ The current capability depends on the input power supply used and in some cases 
 
 ### VEXT - J5 PIN 13 - configured as a 3V3 output
 The WASP board has a 3V3 output linear regulator. 
-This is connected to the WASP 5V bus https://github.com/johnofleek/wasp/blob/master/waspPowerPath.png
+The input power source for the regultator is connected to the WASP 5V bus.  
 To configure the WASP to supply 3V3 to VEXT add jumper J8. 
 There is a 5V input 3V3 output linear regulator on the WASP board that is connected to one side of J8.  
-Net VEXT is on the other side of J8 – the voltage on VEXT sets the I2C / SPI / UARTs GPIO level shifters operating voltage.  
+Net VEXT is on the other side of J8  
+The voltage on VEXT sets the I2C / SPI / UARTs GPIO level shifters operating voltage.    
+For details https://github.com/johnofleek/wasp/blob/master/waspPowerPath.png 
 
 ### VEXT configured as an input
 
