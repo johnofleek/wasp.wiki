@@ -32,6 +32,13 @@ DS2483 hardware had AD1, AD0 set to 0 V this sets the I2C seven bit address as b
 
 Which is 0x18 as seen in the i2cdetect result above
 
+## DS2482 module
 
+It's probable that a module driver for the DS2482 is not available as standard in Legato Linux
 
+```
+root@swi-mdm9x28:~# modprobe ds2482
+modprobe: module ds2482 not found in modules.dep
+```
 
+But could be added through the Legato kernel module method
