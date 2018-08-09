@@ -1,4 +1,5 @@
 # I2C
+VEXT set to internal 3V3 supply - this also provided the power for the I2c device
 
 I2C is voltage level shifted as described here https://github.com/johnofleek/wasp/wiki/waspLogicLevels
 
