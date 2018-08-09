@@ -1,13 +1,11 @@
 # I2C
-VEXT set to internal 3V3 supply - this also provided the power for the I2c device
-
 I2C is voltage level shifted as described here https://github.com/johnofleek/wasp/wiki/waspLogicLevels
 
 I2C signals are described here https://github.com/johnofleek/wasp/wiki/WASP_J5_30W_header
 
 
 # WP76 I2C example DS2483 I2C<->1-wire device 
-
+VEXT set to internal 3V3 supply - this also provided the power for the I2c device
 Scan for device on WP76 bus (note WP76 has /dev/i2c-4)
 
 ```
