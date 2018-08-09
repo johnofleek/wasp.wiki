@@ -40,5 +40,5 @@ root@swi-mdm9x28:~# modprobe ds2482
 modprobe: module ds2482 not found in modules.dep
 ```
 
-But could be added through the Legato kernel module method
-This "may" be useful https://seahu.webnode.cz/_files/200000083-58f3659ef7/How%20to%20use%201-Wire%20bus-5.pdf
+But could be added through the Legato kernel module method  
+_This "may" be useful_  https://seahu.webnode.cz/_files/200000083-58f3659ef7/How%20to%20use%201-Wire%20bus-5.pdf
